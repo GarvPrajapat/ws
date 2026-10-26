@@ -1,0 +1,32 @@
+[
+    {
+        "name": "garv",
+        "phone_number": "6376242334",
+        "email": "garv@gmail.com",
+        "password": "meow",
+        "pin": "9226",
+        "acc_num": 1001,
+        "balance": 1400,
+        "reg_time": "2026|10|25, 20 : 56 : 40"
+    },
+    {
+        "name": "ashish",
+        "phone_number": "9460618413",
+        "email": "ashish@gmail.com",
+        "password": "hello",
+        "pin": "1111",
+        "acc_num": 1002,
+        "balance": 0,
+        "reg_time": "2026|10|25, 22 : 54 : 03"
+    },
+    {
+        "name": "durgish",
+        "phone_number": "1234567890",
+        "email": "durgish@gmail.com",
+        "password": "bas",
+        "pin": "1212",
+        "acc_num": 1003,
+        "balance": 0,
+        "reg_time": "2026|10|26, 02 : 20 : 56"
+    }
+]

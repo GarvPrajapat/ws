@@ -1,0 +1,37 @@
+[
+    {
+        "Account_num": 1001,
+        "transaction_type": "deposit",
+        "amount": 1000,
+        "date_and_time": "2026|10|25, 22 : 29 : 52",
+        "balance_after_transaction": 1000
+    },
+    {
+        "Account_num": 1001,
+        "transaction_type": "withdraw",
+        "amount": 200,
+        "date_and_time": "2026|10|25, 22 : 30 : 13",
+        "balance_after_transaction": 800
+    },
+    {
+        "Account_num": 1001,
+        "transaction_type": "withdraw",
+        "amount": 100,
+        "date_and_time": "2026|10|25, 23 : 01 : 49",
+        "balance_after_transaction": 700
+    },
+    {
+        "Account_num": 1001,
+        "transaction_type": "deposit",
+        "amount": 1000,
+        "date_and_time": "2026|10|25, 23 : 03 : 32",
+        "balance_after_transaction": 1700
+    },
+    {
+        "Account_num": 1001,
+        "transaction_type": "withdraw",
+        "amount": 300,
+        "date_and_time": "2026|10|25, 23 : 03 : 44",
+        "balance_after_transaction": 1400
+    }
+]
