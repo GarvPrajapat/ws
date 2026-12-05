@@ -1,0 +1,12 @@
+yoy growth formla 
+
+(old_value - new_value ) / old_value
+
+ex:
+    old_value = 300
+    new_value = 400
+    yoy = (300-400) / 300 => 33.3%
+
+======================================================================>
+same goes for month as well
+

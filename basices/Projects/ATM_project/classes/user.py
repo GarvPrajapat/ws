@@ -57,36 +57,37 @@ from account {self.data['acc_num']} on
             input()
 
     def deposit(self, amount, pin):
-        if pin == self.data['pin']:
-            if amount > 0 : 
-                self.data['balance'] += amount
-                data = None
-                try:
-                    with open("ATM_project/data/trans.json",'r') as f:
-                        data = js.load(f)
-                    data.append({
-                        "Account_num": self.data["acc_num"],
-                        "transaction_type": "deposit",
-                        "amount": amount,
-                        "date_and_time": t.strftime("%Y|%m|%d, %H : %M : %S"),
-                        "balance_after_transaction": self.data["balance"],
-                    })
-                    with open("ATM_project/data/trans.json", "w") as f:
-                        js.dump(data,f,indent=4)
-                    print(f"""
+        while pin != self.data['pin']:
+            pin = input("The Pin is not Correct...\nGive New one or Press enter to Cancel Transaction")
+            if pin == "":
+                return
+
+        if amount < 0 : 
+            raise Exception("Invalid deposit amount...")
+        
+        self.data['balance'] += amount
+        data = None
+        try:
+            with open("ATM_project/data/trans.json",'r') as f:
+                data = js.load(f)
+            data.append({
+                "Account_num": self.data["acc_num"],
+                "transaction_type": "deposit",
+                "amount": amount,
+                "date_and_time": t.strftime("%Y|%m|%d, %H : %M : %S"),
+                "balance_after_transaction": self.data["balance"],
+            })
+            with open("ATM_project/data/trans.json", "w") as f:
+                js.dump(data,f,indent=4)
+            print(f"""
 Amount {amount} has been Credited 
 from account {self.data['acc_num']} on
 {t.strftime("%Y|%m|%d, %H : %M : %S")}
 """)    
-                    t.sleep(2)
-                except Exception as er:
-                    print(er)
-                    input()
-            else:
-                raise Exception("Invalid deposit amount...")
-        else:
-            print("Enter a Correct pin")
             t.sleep(2)
+        except Exception as er:
+            print(er)
+            input()
 
     def change_pin(self, old_pin, new_pin):
         if old_pin == self.data['pin']:
